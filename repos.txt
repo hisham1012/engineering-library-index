@@ -1,0 +1,49 @@
+# UI and liquid glass
+shadcn-ui/ui
+tailwindlabs/tailwindcss
+nextlevelbuilder/ui-ux-pro-max-skill
+Leonxlnx/taste-skill
+pbakaus/impeccable
+nexu-io/open-design
+cathrynlavery/diagram-design
+zarazhangrui/frontend-slides
+JCodesMore/ai-website-cloner-template
+
+# 3D and landing pages
+mrdoob/three.js
+pmndrs/react-three-fiber
+Alchemist0823/three.quarks
+remotion-dev/remotion
+LottieFiles/motion-design-skill
+NiazMorshed2007/reanimate
+Tejashmakwana/motionmaxxing
+alchaincyf/huashu-motion
+alchaincyf/huashu-art-motion
+storytold/effectcraft
+alexgreensh/anidoodle
+feitangyuan/onetake
+Vincentwei1021/anything2explainer
+
+# Engineering and construction
+ladybug-tools/ladybug
+datadrivenconstruction/OpenConstructionDesign
+manycore-research/SpatialLM
+mhyrr/sketchup-mcp
+Rumeasiyan/roomsmith
+ChanMeng666/archlang
+yunfanye/openhouse-3d
+pascalorg/editor
+
+# Charts and data
+recharts/recharts
+chartjs/Chart.js
+d3/d3
+
+# Media and AI tools
+m-bain/whisperX
+FFmpeg/FFmpeg
+anthropics/skills
+joeblau/broski
+brianlee0113/hire-your-mck
+EL4CTEO/blender-skills
+lemomo-ai/lemo-opuscar
