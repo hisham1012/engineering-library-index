@@ -15,7 +15,9 @@ GET https://api.github.com/repos/{owner}/{repo}                  -> description,
 GET https://api.github.com/repos/{owner}/{repo}/releases/latest   -> tag_name (404 means no GitHub release)
 ```
 
-To refresh: read `repos.txt`, request those two endpoints for each line, and replace the licence and last-release cells for that row. Nothing is installed and nothing is built; it is a read of public metadata. If a call comes back 403 the request rate is too high: space the calls a few seconds apart and continue from where it stopped.
+This runs itself. `.github/workflows/main.yml` calls `refresh.py` every day at 03:17 UTC (06:17 in Riyadh), rewrites the tables from the API, and commits whatever changed. The workflow uses the repository's own token, so no credential is stored in this repo or anywhere else. To run it now: **Actions** -> **Refresh library index** -> **Run workflow**. The job prints how many rows it touched.
+
+By hand, if the workflow is ever unavailable: read `repos.txt`, request the two endpoints for each line, and replace the licence and last-release cells for that row. If a call comes back 403 the request rate is too high: space the calls a few seconds apart and continue from where it stopped.
 
 To add a library: add the line to `repos.txt` under its group, star the repository, and add it to the same list on the account.
 
