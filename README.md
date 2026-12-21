@@ -43,7 +43,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | MIT | r187 | Anything 3D in the browser: models, scenes, a building you can orbit. |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | MIT | r188 | Anything 3D in the browser: models, scenes, a building you can orbit. |
 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 🇨🇭 A React renderer for Three.js | MIT | v9.8.2 | The same 3D inside a React page, in components. |
 | [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Three.quarks is a general purpose particle system /  VFX engine for three.js | MIT | no GitHub release | Particles: dust, sparks, debris, smoke. |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React | NOASSERTION | v4.0.550 | Video rendered from React, when the video is data or repeats. |
@@ -52,7 +52,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a m... | Apache-2.0 | no GitHub release | Add motion to a landing page that feels static. |
 | [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) | 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to... | MIT | v0.6.1 | Scroll-driven motion for landing pages. |
 | [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。 | MIT | v1.3.2 | Art-directed motion for a hero or a poster-like page. |
-| [storytold/effectcraft](https://github.com/storytold/effectcraft) | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust | Apache-2.0 | v0.26.0 | Transitions and effects as a library, not hand-written CSS. |
+| [storytold/effectcraft](https://github.com/storytold/effectcraft) | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust | Apache-2.0 | v0.27.0 | Transitions and effects as a library, not hand-written CSS. |
 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored fil... | Apache-2.0 | v0.10.2 | Doodle-style animation for an explainer. |
 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camer... | NOASSERTION | v1.1.0-lite | A short clip generated in one pass. |
 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canva... | NOASSERTION | no GitHub release | Turn a document or a topic into an explainer. |
@@ -62,7 +62,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
 | [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.45.8 | Sun, daylight and weather before a facade or roof is fixed. |
-| [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, bro... | AGPL-3.0 | v2.0.7 | Open data schemas for construction quantities and models. |
+| [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, bro... | AGPL-3.0 | v2.0.8 | Open data schemas for construction quantities and models. |
 | [manycore-research/SpatialLM](https://github.com/manycore-research/SpatialLM) | [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling | NOASSERTION | v0.1.1 | Turn a point cloud or a scan into a spatial layout. |
 | [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) | Sketchup Model Context Protocol | none detected | no GitHub release | Drive SketchUp from an agent when the model must be real geometry. |
 | [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal... | MIT | no GitHub release | Room layouts to test a plan quickly. |
