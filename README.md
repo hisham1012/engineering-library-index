@@ -61,7 +61,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
-| [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.45.8 | Sun, daylight and weather before a facade or roof is fixed. |
+| [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.45.9 | Sun, daylight and weather before a facade or roof is fixed. |
 | [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, bro... | AGPL-3.0 | v2.1.0 | Open data schemas for construction quantities and models. |
 | [manycore-research/SpatialLM](https://github.com/manycore-research/SpatialLM) | [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling | NOASSERTION | v0.1.1 | Turn a point cloud or a scan into a spatial layout. |
 | [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) | Sketchup Model Context Protocol | none detected | no GitHub release | Drive SketchUp from an agent when the model must be real geometry. |
