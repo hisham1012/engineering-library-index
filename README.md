@@ -33,7 +33,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | MIT | v4.3.5 | Utility CSS. The base every page here is built on. |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | MIT | v2.15.0 | A worked UI/UX brief to hand an agent before it designs a page. |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of... | MIT | v2.6.0 | A taste check on a design before it ships. |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,... | Apache-2.0 | skill-v4.13.20 | Type, spacing and layout reviewed against a written standard. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit,... | Apache-2.0 | engine-v0.1.56 | Type, spacing and layout reviewed against a written standard. |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, we... | Apache-2.0 | open-design-v0.27.4 | Design-system pieces for a page that should look like a product. |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 d... | MIT | no GitHub release | Diagrams that explain a system, drawn without a design tool. |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create beautiful slides on the web using a coding agent's frontend skills | MIT | v2.1.0 | A deck built as a web page, when it has to move or embed. |
@@ -62,11 +62,11 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
 | [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.45.9 | Sun, daylight and weather before a facade or roof is fixed. |
-| [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, bro... | AGPL-3.0 | v2.1.0 | Open data schemas for construction quantities and models. |
+| [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, bro... | AGPL-3.0 | v2.1.1 | Open data schemas for construction quantities and models. |
 | [manycore-research/SpatialLM](https://github.com/manycore-research/SpatialLM) | [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling | NOASSERTION | v0.1.1 | Turn a point cloud or a scan into a spatial layout. |
 | [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) | Sketchup Model Context Protocol | none detected | no GitHub release | Drive SketchUp from an agent when the model must be real geometry. |
 | [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal... | MIT | no GitHub release | Room layouts to test a plan quickly. |
-| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF... | MIT | v1.75.0 | Architectural intent in a form a model can act on. |
+| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF... | MIT | v1.77.0 | Architectural intent in a form a model can act on. |
 | [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d) | Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video. Photo camera solvi... | MIT | v0.1.0 | A 3D house walkthrough for a sample or a portfolio page. |
 | [pascalorg/editor](https://github.com/pascalorg/editor) | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | MIT | @pascal-app/cli@1.1.6 | A 3D editor in the browser when a client needs to move around a model. |
 
@@ -75,7 +75,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
 | [recharts/recharts](https://github.com/recharts/recharts) | Redefined chart library built with React and D3 | MIT | v3.11.3 | Charts in a React dashboard with sensible defaults. |
-| [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | Simple HTML5 Charts using the <canvas> tag | MIT | v4.6.3 | A chart on a plain HTML page, no framework. |
+| [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | Simple HTML5 Charts using the <canvas> tag | MIT | v4.6.4 | A chart on a plain HTML page, no framework. |
 | [d3/d3](https://github.com/d3/d3) | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | ISC | v7.9.2 | Custom visuals where the shape of the chart is the point. |
 
 ## Media and AI tools
