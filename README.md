@@ -46,7 +46,7 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | MIT | r188 | Anything 3D in the browser: models, scenes, a building you can orbit. |
 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 🇨🇭 A React renderer for Three.js | MIT | v9.8.2 | The same 3D inside a React page, in components. |
 | [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks) | Three.quarks is a general purpose particle system /  VFX engine for three.js | MIT | no GitHub release | Particles: dust, sparks, debris, smoke. |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React | NOASSERTION | v4.0.552 | Video rendered from React, when the video is data or repeats. |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 🎥      Make videos programmatically with React | NOASSERTION | v4.0.553 | Video rendered from React, when the video is data or repeats. |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation princ... | MIT | no GitHub release | Small UI motion (loading, success, icons) without hand-animating. |
 | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same. | MIT | no GitHub release | Rebuild a motion reference from a video or GIF. |
 | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a m... | Apache-2.0 | no GitHub release | Add motion to a landing page that feels static. |
@@ -61,12 +61,12 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 
 | Library | What it is | Licence | Last release | Use this when |
 | --- | --- | --- | --- | --- |
-| [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.45.10 | Sun, daylight and weather before a facade or roof is fixed. |
+| [ladybug-tools/ladybug](https://github.com/ladybug-tools/ladybug) | 🐞 Core ladybug library for weather data analysis and visualization | AGPL-3.0 | v0.46.0 | Sun, daylight and weather before a facade or roof is fixed. |
 | [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Open-source CAD-BIM editor where you and your AI build the same model with the same 241 tools: desktop, bro... | AGPL-3.0 | v2.1.4 | Open data schemas for construction quantities and models. |
 | [manycore-research/SpatialLM](https://github.com/manycore-research/SpatialLM) | [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling | NOASSERTION | v0.1.1 | Turn a point cloud or a scan into a spatial layout. |
 | [mhyrr/sketchup-mcp](https://github.com/mhyrr/sketchup-mcp) | Sketchup Model Context Protocol | none detected | no GitHub release | Drive SketchUp from an agent when the model must be real geometry. |
 | [Rumeasiyan/roomsmith](https://github.com/Rumeasiyan/roomsmith) | Open-source AI interior design agent. Turn room photos into scaled floor plans, wall elevations, photoreal... | MIT | no GitHub release | Room layouts to test a plan quickly. |
-| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF... | MIT | v1.83.0 | Architectural intent in a form a model can act on. |
+| [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang) | Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF... | MIT | v1.86.0 | Architectural intent in a form a model can act on. |
 | [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d) | Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video. Photo camera solvi... | MIT | v0.1.0 | A 3D house walkthrough for a sample or a portfolio page. |
 | [pascalorg/editor](https://github.com/pascalorg/editor) | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. | MIT | @pascal-app/cli@1.1.6 | A 3D editor in the browser when a client needs to move around a model. |
 
@@ -87,5 +87,5 @@ The paid products stay off GitHub: the RC Design Tool, the Concrete & Rebar Take
 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | none detected | no GitHub release | Reference skill files for agent workflows. |
 | [joeblau/broski](https://github.com/joeblau/broski) | see repository | none detected | no GitHub release | A starting skeleton for an agent-built app. |
 | [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) | Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source fo... | MIT | v1.5.0 | A deck or a pitch page with editable charts and a source per number. |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor:... | MIT | v2.1.3 | Blender recipes for rendering a model properly. |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor:... | MIT | v2.1.4 | Blender recipes for rendering a model properly. |
 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style... | NOASSERTION | v2.0.0 | Film and image styles written as code, for generated visuals. |
